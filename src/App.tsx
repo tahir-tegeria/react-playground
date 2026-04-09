@@ -2,13 +2,15 @@ import { useState } from "react";
 import ComponentsSection from "./sections/ComponentsSection";
 import HooksSection from "./sections/HooksSection";
 import ApiFetchSection from "./sections/ApiFetchSection";
+import GameSection from "./sections/GameSection";
 
-type Tab = "components" | "hooks" | "api";
+type Tab = "components" | "hooks" | "api" | "game";
 
 const TABS: { id: Tab; label: string }[] = [
   { id: "components", label: "Components" },
   { id: "hooks", label: "Hooks" },
   { id: "api", label: "API Fetch" },
+  { id: "game", label: " Game " },
 ];
 
 const App = () => {
@@ -47,6 +49,7 @@ const App = () => {
       {activeTab === "components" && <ComponentsSection />}
       {activeTab === "hooks" && <HooksSection />}
       {activeTab === "api" && <ApiFetchSection />}
+      {activeTab === "game" && <GameSection />}
     </div>
   );
 };

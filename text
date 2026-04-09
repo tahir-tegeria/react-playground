@@ -1,0 +1,13 @@
+Build a small React app with the following behaviour:
+                                                                                                        
+  Render 9 boxes in a grid. Each box starts face-down (blank).                                                                                                    
+  - When the user clicks a blank box, it flips and displays a number. The number reflects the order it was flipped — the first box clicked shows 1, the second shows 2, and so on.                                                                                                                                                                                      
+  - When the user clicks a flipped box, it unflips and goes blank again. Any boxes that were flipped after it have their numbers decremented by 1 to close the gap.
+                                                                                                            
+  Example:                                                                                                                                                                                                                                                                                                                                                              
+  - Flip box A → shows 1                                                                                                                                                                                                                                                                                                                                                
+  - Flip box B → shows 2                                                                                                                                                                                                                                                                                                                                                
+  - Flip box C → shows 3
+  - Unflip box B → box B goes blank, box C now shows 2
+                                                                                                                                                                                                                                                                                                                                                                        
+  There are no other requirements — use whatever approach feels right to you

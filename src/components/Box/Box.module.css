@@ -1,0 +1,29 @@
+.box {
+  border: 1px solid black;
+  height: 200px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.5s ease;
+  
+}
+
+.isFlipped {
+  transform: rotateY(180deg);
+  box-shadow: 0 0 10px black;
+}
+
+.box h3{
+  font-size: 30px;
+  transform: rotateY(180deg);
+}
+
+.notVisible{
+  opacity: 0;
+}
+
+.visible{
+  opacity: 1;
+}
